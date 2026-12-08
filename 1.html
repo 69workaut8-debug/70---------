@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>70 Лицей | Интернет дүкөн</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">70 <span>ЛИЦЕЙ</span></div>
+    <p>Лицейдин ички интернет дүкөнү</p>
+    <nav>
+    <a href="#home">Башкы бет</a>
+    <a href="#food">Тез татым</a>
+    <a href="#drinks">Суусундуктар</a>
+    <a href="#stationery">Канцтоварлар</a>
+    <a href="#services">Кызматтар</a>
+
+    <a href="#cart" id="cartToggle">
+    🛒 Себет (<span id="cartCount">0</span>)
+</a>
+</nav>
+</header>
+
+<section class="welcome" id="home">
+    <h1>Кош келиңиз!</h1>
+    <h2>70-кесиптик лицейдин интернет дүкөнү</h2>
+    <p>Мугалимдер жана студенттер үчүн ыңгайлуу онлайн заказ!</p>
+    <a href="#food" class="main-btn">Товарларды көрүү</a>
+</section>
+
+<main>
+
+    <section class="products-section" id="food">
+        <h2>🍔 Тез татым</h2>
+        <div class="products">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?w=600" alt="Пирожки">
+                <h3>Пирожки</h3>
+                <p>25 сом</p>
+                <button onclick="addToCart('Пирожки',25)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1532634896-26909d0d4b8c?w=600" alt="Самса">
+                <h3>Самса</h3>
+                <p>30 сом</p>
+                <button onclick="addToCart('Самса',30)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Гамбургер">
+                <h3>Гамбургер</h3>
+                <p>180 сом</p>
+                <button onclick="addToCart('Гамбургер',180)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Лакомка">
+                <h3>Лакомка</h3>
+                <p>25 сом</p>
+                <button onclick="addToCart('Лакомка',25)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="Булочка">
+                <h3>Булочка</h3>
+                <p>25 сом</p>
+                <button onclick="addToCart('Булочка',25)">Себетке кошуу</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="products-section" id="drinks">
+        <h2>🥤 Суусундуктар</h2>
+        <div class="products">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Ысык кофе">
+                <h3>Ысык кофе</h3>
+                <p>20 сом</p>
+                <button onclick="addToCart('Ысык кофе',20)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600" alt="Ысык чай">
+                <h3>Ысык чай</h3>
+                <p>10 сом</p>
+                <button onclick="addToCart('Ысык чай',10)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=600" alt="Газ суу">
+                <h3>Газ суу</h3>
+                <p>60 сом</p>
+                <button onclick="addToCart('Газ суу',60)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600" alt="Муздак чай">
+                <h3>Муздак чай</h3>
+                <p>60 сом</p>
+                <button onclick="addToCart('Муздак чай',60)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1564419320461-6870880221ad?w=600" alt="Суу">
+                <h3>Суу</h3>
+                <p>50 сом</p>
+                <button onclick="addToCart('Суу',50)">Себетке кошуу</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="products-section" id="stationery">
+        <h2>📚 Канцтоварлар</h2>
+        <div class="products">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600" alt="Ручка">
+                <h3>Ручка</h3>
+                <p>20 сом</p>
+                <button onclick="addToCart('Ручка',20)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600" alt="Дептер">
+                <h3>Дептер</h3>
+                <p>30 сом</p>
+                <button onclick="addToCart('Дептер',30)">Себетке кошуу</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600" alt="А4 баракча">
+                <h3>А4 баракча (1 даана)</h3>
+                <p>3 сом</p>
+                <button onclick="addToCart('А4 баракча',3)">Себетке кошуу</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2>📝 Кызматтарга заказ берүү</h2>
+        <p>Реферат жана конспект план боюнча баа телефон аркылуу макулдашылат.</p>
+
+        <form id="serviceForm">
+            <label>Кызматтын түрү</label>
+            <select id="serviceType" required>
+                <option value="">Тандаңыз</option>
+                <option value="Реферат">Реферат (студенттер үчүн)</option>
+                <option value="Конспект план">Конспект план (мугалимдер үчүн)</option>
+            </select>
+
+            <input type="text" id="serviceTopic" placeholder="Темасын жазыңыз" required>
+            <input type="text" id="serviceName" placeholder="Аты-жөнүңүз" required>
+            <input type="tel" id="servicePhone" placeholder="Телефон номериңиз" required>
+            <button type="submit">Заказ жөнөтүү</button>
+        </form>
+    </section>
+
+    <section class="cart-section" id="cart">
+        <h2>🛒 Менин себетчем</h2>
+
+        <div id="cartItems">
+            <p class="empty">Себет азырынча бош.</p>
+        </div>
+
+        <h3>Жалпы сумма: <span id="total">0</span> сом</h3>
+
+        <h2>📦 Жеткирүү маалыматы</h2>
+
+        <form id="orderForm">
+            <input type="text" id="customerName" placeholder="Аты-жөнүңүз" required>
+            <input type="tel" id="customerPhone" placeholder="Телефон номериңиз" required>
+            <input type="number" id="floor" placeholder="Канчанчы кабат?" min="1" required>
+            <input type="text" id="room" placeholder="Кабинеттин номери" required>
+            <textarea id="comment" placeholder="Кошумча маалымат (милдеттүү эмес)"></textarea>
+            <button type="submit">Заказды жөнөтүү</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+</main>
+
+<footer>
+    <h3>70-кесиптик лицей</h3>
+    <p>Мугалимдер жана студенттер үчүн интернет дүкөн</p>
+    <p>© 2026 Бардык укуктар корголгон</p>
+</footer>
+
+<script src="1.js"></script>
+</body>
+</html>
